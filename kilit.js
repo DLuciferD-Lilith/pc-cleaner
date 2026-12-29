@@ -1,4 +1,4 @@
-// PC Temizlik — kilitli dosya silici.
+// PC Cleaner — kilitli dosya silici.
 // Dosyayı kullanan süreçleri Windows Yeniden Başlatma Yöneticisi (rstrtmgr) ile bulur; kullanıcı onaylarsa
 // bu süreçleri kapatır (servisleri durdurur), erişim engellerini (salt okunur, sahiplik, izinler) kaldırıp siler.
 // Yine de silinemeyenler Windows'un bir sonraki açılışında silinmek üzere işaretlenir (MoveFileEx).

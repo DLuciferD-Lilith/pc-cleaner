@@ -1,4 +1,4 @@
-# PC Temizlik
+# PC Cleaner
 
 **English** | [Türkçe](#türkçe)
 
@@ -34,7 +34,7 @@ To change the language, use the menu at the top of the window.
 
 ### What was tested
 
-Version 1.1.0 was tested on one Windows 11 Pro PC, **without administrator rights**:
+Version 1.1.0 (released as 1.2.0 under the new name PC Cleaner) was tested on one Windows 11 Pro PC, **without administrator rights**:
 
 - Scanning in all cleanup categories, listing installed programs and scanning for leftovers.
 - Force-deleting a locked file (including closing the program that used it) and a folder with blocked permissions.
@@ -62,7 +62,7 @@ The installer is written to `dist/`.
 
 ### Security
 
-Please report vulnerabilities privately, through "Report a vulnerability" on the repository's Security tab.
+Please report vulnerabilities privately, through "Report a vulnerability" on the Security tab. Report other problems on the Issues page.
 
 ---
 
@@ -92,7 +92,7 @@ Dili pencerenin üstündeki menüden değiştirebilirsin.
 
 ### Neler test edildi
 
-1.1.0 sürümü tek bir Windows 11 Pro bilgisayarda, **yönetici yetkisi olmadan** test edildi:
+1.1.0 sürümü (yeni adıyla PC Cleaner 1.2.0) tek bir Windows 11 Pro bilgisayarda, **yönetici yetkisi olmadan** test edildi:
 
 - Tüm temizlik kategorilerinde tarama, kurulu programların listelenmesi ve kalıntı taraması.
 - Kilitli bir dosyanın (kullanan program kapatılarak) ve izinleri engellenmiş bir klasörün zorla silinmesi.
@@ -112,7 +112,7 @@ Node.js gerekir. Komutlar yukarıdaki "Build from source" bölümündedir.
 
 ### Güvenlik
 
-Açıkları lütfen deponun Security sekmesindeki "Report a vulnerability" ile gizli olarak bildir.
+Güvenlik açıklarını lütfen Security sekmesindeki "Report a vulnerability" ile gizli olarak, diğer sorunları Issues sayfasından bildir.
 
 ### License / Lisans
 

@@ -1,4 +1,4 @@
-// PC Temizlik — kategori tanımları, boyut tarama ve silme işlemleri (ana süreçte çalışır).
+// PC Cleaner — kategori tanımları, boyut tarama ve silme işlemleri (ana süreçte çalışır).
 // Kullanımdaki dosyalar silinemez; bunlar atlanır ve "atlanan" olarak sayılır.
 // Disk Temizleme (cleanmgr) kullanılmaz: eski Windows klasörleri doğrudan, eski sürücüler pnputil ile,
 // Teslim İyileştirme kendi PowerShell komutuyla temizlenir.
@@ -220,7 +220,7 @@ function calisiyorMu(surec) {
 }
 
 // agac=false: yalnızca sürecin kendisi kapatılır. Gezgin'de şarttır: masaüstünden açılan bütün programlar
-// (PC Temizlik dahil) onun alt sürecidir ve /T hepsini kaydetmeden kapatır.
+// (PC Cleaner dahil) onun alt sürecidir ve /T hepsini kaydetmeden kapatır.
 async function kapat(surec, agac = true) {
   if (!(await calisiyorMu(surec))) return;
   await new Promise((coz) => {

@@ -1,4 +1,4 @@
-// PC Temizlik — Program Kaldır sayfası.
+// PC Cleaner — Program Kaldır sayfası.
 // Programın kendi kaldırıcısını çalıştırır, ardından kalıntıları listeler; kullanıcı seçtiklerini siler.
 
 const pr = {

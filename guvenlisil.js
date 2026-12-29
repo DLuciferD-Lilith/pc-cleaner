@@ -1,4 +1,4 @@
-// PC Temizlik — yönlendirmeye dayanıklı silme.
+// PC Cleaner — yönlendirmeye dayanıklı silme.
 // Yönetici yetkisiyle yola göre silmek tehlikelidir: başka bir program, denetim ile silme arasında klasörü bir bağlantıyla
 // değiştirip silmeyi başka yere yönlendirebilir. Burada her öğe önce açılır, açılan öğenin gerçek yolu beklenenle
 // karşılaştırılır ve silme aynı tanıtıcı (handle) üzerinden yapılır; arada değişen bir yol sonucu etkileyemez.

@@ -1,4 +1,4 @@
-// PC Temizlik — modüllerin paylaştığı yardımcılar: PowerShell çalıştırma, korunan yollar.
+// PC Cleaner — modüllerin paylaştığı yardımcılar: PowerShell çalıştırma, korunan yollar.
 const fs = require('fs');
 const path = require('path');
 const os = require('os');

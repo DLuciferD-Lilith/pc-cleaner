@@ -1,4 +1,4 @@
-// PC Temizlik — Zorla Sil sayfası (kilitli dosya ve klasörler).
+// PC Cleaner — Zorla Sil sayfası (kilitli dosya ve klasörler).
 
 const zs = {
   ogeler: new Map(),   // yol -> { yol, bilgi, durum: 'inceleniyor' | 'hazir' | 'siliniyor' | sonuç durumu, mesaj }

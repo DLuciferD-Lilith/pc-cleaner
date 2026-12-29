@@ -1,4 +1,4 @@
-// PC Temizlik — arayüz
+// PC Cleaner — arayüz
 const api = window.temizlik;
 const $ = (s, k = document) => k.querySelector(s);
 

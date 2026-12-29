@@ -1,4 +1,4 @@
-// PC Temizlik — program kaldırıcı.
+// PC Cleaner — program kaldırıcı.
 // 1) Programın kendi kaldırıcısını çalıştırır ve bitmesini bekler (kendini geçici klasöre kopyalayan kaldırıcılar dahil).
 // 2) Geride kalan klasörleri, kısayolları, kayıt defteri anahtarlarını, başlangıç kayıtlarını, servisleri ve
 //    zamanlanmış görevleri arar. Hiçbir şey kullanıcı seçmeden silinmez.
@@ -11,7 +11,7 @@ const { psJson, korunmaSebebi, altindaMi, bekle, ONEDRIVE, YEREL, ROAMING, PDATA
 const { boyutu } = require('./temizleyici');
 const kilit = require('./kilit');
 
-const YEDEK_KOKU = path.join(YEREL, 'PC Temizlik', 'Yedekler');
+const YEDEK_KOKU = path.join(YEREL, 'PC Cleaner', 'Yedekler');
 const BEKLEME_SINIRI = 30 * 60 * 1000;
 
 let programlar = new Map();   // anahtar -> program
@@ -116,7 +116,7 @@ async function geriYuklemeNoktasi(ad) {
 $yol = 'HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\SystemRestore'
 $eski = (Get-ItemProperty $yol -Name SystemRestorePointCreationFrequency -ErrorAction SilentlyContinue).SystemRestorePointCreationFrequency
 Set-ItemProperty $yol -Name SystemRestorePointCreationFrequency -Value 0 -Type DWord -ErrorAction SilentlyContinue
-try { Checkpoint-Computer -Description ("PC Temizlik: " + $girdi) -RestorePointType APPLICATION_UNINSTALL -ErrorAction Stop; $tamam = $true }
+try { Checkpoint-Computer -Description ("PC Cleaner: " + $girdi) -RestorePointType APPLICATION_UNINSTALL -ErrorAction Stop; $tamam = $true }
 catch { $tamam = $false }
 finally {
   if ($null -eq $eski) { Remove-ItemProperty $yol -Name SystemRestorePointCreationFrequency -ErrorAction SilentlyContinue }

@@ -1,4 +1,4 @@
-// PC Temizlik — ana süreç. Pencereyi açar, tarama/temizlik isteklerini temizleyici.js'e iletir.
+// PC Cleaner — ana süreç. Pencereyi açar, tarama/temizlik isteklerini temizleyici.js'e iletir.
 const { app, BrowserWindow, ipcMain, nativeTheme, Menu, dialog, shell } = require('electron');
 const fs = require('fs');
 const path = require('path');
@@ -19,11 +19,11 @@ const tekKopya = app.requestSingleInstanceLock();
 if (!tekKopya) app.quit();
 
 // ---------- sağ tık "Zorla sil" ----------
-// Yükleyici dosya/klasör sağ tık menüsüne `"PC Temizlik.exe" --zorla-sil "<yol>"` komutunu ekler.
+// Yükleyici dosya/klasör sağ tık menüsüne `"PC Cleaner.exe" --zorla-sil "<yol>"` komutunu ekler.
 // Birden çok öğe seçilince Windows her öğe için ayrı başlatır; sonrakiler second-instance ile buraya gelir.
 
-const SAG_TIK_ANAHTARLARI = ['HKCR\\*\\shell\\PCTemizlikZorlaSil', 'HKCR\\Directory\\shell\\PCTemizlikZorlaSil'];
-const SAG_TIK_METNI = { tr: 'PC Temizlik ile zorla sil', en: 'Force delete with PC Temizlik', de: 'Mit PC Temizlik erzwungen löschen' };
+const SAG_TIK_ANAHTARLARI = ['HKCR\\*\\shell\\PCCleanerForceDelete', 'HKCR\\Directory\\shell\\PCCleanerForceDelete'];
+const SAG_TIK_METNI = { tr: 'PC Cleaner ile zorla sil', en: 'Force delete with PC Cleaner', de: 'Mit PC Cleaner erzwungen löschen' };
 
 let baglamBekleyen = [];   // arayüz hazır olmadan gelen yollar
 
@@ -71,7 +71,7 @@ function pencereAc() {
     minWidth: 820,
     minHeight: 620,
     show: false,
-    title: 'PC Temizlik',
+    title: 'PC Cleaner',
     icon: path.join(__dirname, 'simge.ico'),
     backgroundColor: nativeTheme.shouldUseDarkColors ? '#0f1115' : '#f4f5f8',
     titleBarStyle: 'hidden',
@@ -96,7 +96,7 @@ function gonder(kanal, veri) {
 }
 
 // ---------- dil ----------
-// Yükleyici seçilen dili HKLM\Software\PC Temizlik\Dil değerine (Windows dil kodu) yazar.
+// Yükleyici seçilen dili HKLM\Software\PC Cleaner\Dil değerine (Windows dil kodu) yazar.
 // Uygulama içinden seçilen dil ayarlar.json'da tutulur; yeniden kurulumda farklı dil seçilirse o geçerli olur.
 
 const DILLER = ['tr', 'en', 'de'];
@@ -115,7 +115,7 @@ function ayarlariYaz(ayarlar) {
 
 function kayitDili(gorunum) {
   return new Promise((coz) => {
-    const s = spawn(ARAC.reg, ['query', 'HKLM\\Software\\PC Temizlik', '/v', 'Dil', gorunum], { windowsHide: true });
+    const s = spawn(ARAC.reg, ['query', 'HKLM\\Software\\PC Cleaner', '/v', 'Dil', gorunum], { windowsHide: true });
     let cikti = '';
     s.stdout.on('data', (d) => { cikti += d; });
     s.on('close', () => coz(KURULUM_DILLERI[Number((/REG_\w+\s+(\S+)/.exec(cikti) || [])[1])] || null));

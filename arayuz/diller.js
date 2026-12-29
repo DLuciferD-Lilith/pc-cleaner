@@ -1,4 +1,4 @@
-// PC Temizlik — arayüz metinleri (Türkçe, İngilizce, Almanca).
+// PC Cleaner — arayüz metinleri (Türkçe, İngilizce, Almanca).
 // Dil, kurulumda seçilir (yükleyici kayıt defterine yazar) ve uygulama içinden değiştirilebilir.
 const DILLER = {
   tr: {
@@ -159,7 +159,7 @@ const DILLER = {
     'kod.windows': 'Windows klasörü korunuyor.',
     'kod.sistemKlasoru': 'Bu bir sistem klasörü; yalnızca içindeki öğeler silinebilir.',
     'kod.windowsKullaniyor': 'Windows bu öğeyi kullanıyor.',
-    'kod.kendisi': 'PC Temizlik\'in kendi dosyaları.',
+    'kod.kendisi': 'PC Cleaner\'ın kendi dosyaları.',
     'kod.silinemedi': 'Silinemedi. Yönetici olarak çalıştırdığından emin ol.',
     'kod.programYok': 'Program artık listede değil. Listeyi yenile.',
     'kod.mesgul': 'Başka bir işlem sürüyor, bitmesini bekle.',
@@ -327,7 +327,7 @@ const DILLER = {
     'kod.windows': 'The Windows folder is protected.',
     'kod.sistemKlasoru': 'This is a system folder; only items inside it can be deleted.',
     'kod.windowsKullaniyor': 'Windows uses this item.',
-    'kod.kendisi': 'PC Temizlik\'s own files.',
+    'kod.kendisi': 'PC Cleaner\'s own files.',
     'kod.silinemedi': 'Couldn\'t delete. Make sure the app is running as administrator.',
     'kod.programYok': 'The program is no longer listed. Refresh the list.',
     'kod.mesgul': 'Another operation is running, wait for it to finish.',
@@ -495,7 +495,7 @@ const DILLER = {
     'kod.windows': 'Der Windows-Ordner ist geschützt.',
     'kod.sistemKlasoru': 'Dies ist ein Systemordner; nur Elemente darin können gelöscht werden.',
     'kod.windowsKullaniyor': 'Windows verwendet dieses Element.',
-    'kod.kendisi': 'Eigene Dateien von PC Temizlik.',
+    'kod.kendisi': 'Eigene Dateien von PC Cleaner.',
     'kod.silinemedi': 'Konnte nicht gelöscht werden. Stelle sicher, dass die App als Administrator läuft.',
     'kod.programYok': 'Das Programm ist nicht mehr aufgeführt. Aktualisiere die Liste.',
     'kod.mesgul': 'Ein anderer Vorgang läuft, bitte warten.',
