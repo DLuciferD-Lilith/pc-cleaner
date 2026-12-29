@@ -1,0 +1,10 @@
+node_modules/
+dist/
+gizli/
+.env*
+*.pfx
+*.p12
+*.pem
+*.key
+*.log
+.claude/

@@ -1,0 +1,83 @@
+{
+  "name": "pc-temizlik",
+  "productName": "PC Temizlik",
+  "version": "1.1.0",
+  "description": "Free Windows junk cleaner, uninstaller and locked-file remover / Ücretsiz Windows temizleyici",
+  "main": "main.js",
+  "private": true,
+  "author": "DLuciferD",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^44.13.3",
+    "electron-builder": "^26.15.3"
+  },
+  "overrides": {
+    "tar": "^8.2.3",
+    "minimatch@>=7 <11.0.8": "^11.0.30",
+    "semver@>=7 <=7.8.5": "^7.8.6"
+  },
+  "build": {
+    "appId": "io.github.dluciferd-lilith.pctemizlik",
+    "productName": "PC Temizlik",
+    "copyright": "Free distribution - not for sale",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "ortak.js",
+      "temizleyici.js",
+      "kilit.js",
+      "guvenlisil.js",
+      "kaldirici.js",
+      "arayuz/**",
+      "simge.ico",
+      "package.json"
+    ],
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "simge.ico",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "nsis": {
+      "guid": "7a5145d7-a656-5961-a433-5c872afa823d",
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PC Temizlik",
+      "installerIcon": "simge.ico",
+      "uninstallerIcon": "simge.ico",
+      "installerLanguages": [
+        "tr_TR",
+        "en_US",
+        "de_DE"
+      ],
+      "artifactName": "PCTemizlik-Kurulum-${version}.${ext}",
+      "multiLanguageInstaller": true,
+      "displayLanguageSelector": true,
+      "include": "build/installer.nsh"
+    },
+    "npmRebuild": false
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
